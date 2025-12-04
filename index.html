@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: white;
+        }
+
+        .nav {
+            width: 100vw;
+            height: 10vh;
+            background-color: white;
+            display: flex;
+            align-items: center;
+            /* justify-content: flex-start; */
+        }
+
+        .item img {
+            width: 60px;
+            height: 60px;
+            margin-left: 300px;
+        }
+
+        .bold {
+            font-weight: bolder;
+            font-size: 35px;
+            margin-left: 10px;
+        }
+
+        .it {
+            font-size: 10px;
+            color: gray;
+            margin-left: 15px;
+        }
+
+        ul li img {
+            width: 25px;
+            height: 25px;
+        }
+
+        ul li {
+            list-style: none;
+        }
+
+        .list {
+            display: flex;
+            margin-left: 500px;
+            align-items: center;
+            gap: 40px;
+            font-weight: 500;
+            color: gray;
+        }
+
+        .text {
+            margin: 100px 140px 10px 500px;
+            font-size: 40px;
+            display: flex;
+            gap: 30px;
+        }
+
+        .text2 {
+            margin: 10px 140px 0px 460px;
+            font-size: 22px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .img2 {
+            width: 70px;
+            height: 70px;
+        }
+
+        .text3 {
+            margin-left: 720px;
+            font-size: 22px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .down {
+            margin: 30px 140px 100px 710px;
+            align-items: center;
+            border: 2px solid rgb(19, 105, 105);
+            background-color: rgb(19, 105, 105);
+            color: white;
+            padding: 10px 20px;
+            width: fit-content;
+            border-radius: 6px;
+        }
+
+        .text4 img {
+            width: 50px;
+            height: 50px;
+        }
+
+        .text4 {
+            display: flex;
+            justify-content: center;
+            align-items: end;
+            margin-right: 850px;
+        }
+
+        .text5 {
+            font-size: 20px;
+        }
+
+        .text6 {
+            font-size: 10px;
+            color: gray;
+        }
+
+        .cont {
+            border: 2px solid transparent;
+            height: 1000px;
+            width: 1400px;
+            margin-left: 215px;
+            margin-top: 30px;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            gap: 15px;
+        }
+
+        .item1 {
+            border: 2px solid transparent;
+            width: 400px;
+            height: 220px;
+            background-color: rgb(241, 240, 240);
+            align-items: center;
+            justify-content: center;
+            justify-self: center;
+            border-radius: 15px;
+        }
+
+        .item11 {
+            margin-top: 70px;
+            display: flex;
+            gap: 128px;
+            padding: 8px 16px;
+        }
+
+        .item111 {
+            margin-left: 10px;
+            border: 2px solid cyan;
+            background-color: cyan;
+            border-radius: 5px;
+        }
+
+        .item112 {
+            border: 2px solid rgb(88, 165, 88);
+            margin-right: 10px;
+            background-color: rgb(88, 165, 88);
+            border-radius: 5px;
+        }
+
+        .lang {
+            margin-top: 20px;
+            font-size: 35px;
+        }
+
+        .item111 a,
+        .item112 a {
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .sub {
+            font-size: 16px;
+            margin-top: 10px;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="nav">
+        <div class="item"><img src="https://avatars.githubusercontent.com/u/8560479?s=200&v=4"></div>
+        <div class="ite">
+            <span class="bold"> Ultra Edit</span>
+            <div class="it">
+                An Idera Inc. Company
+            </div>
+        </div>
+        <div>
+
+            <ul class="list">
+                <li>Products ˅</li>
+                <li>Pricing ˅</li>
+                <li>Resources ˅</li>
+                <li>About Us ˅</li>
+                <li><img
+                        src="https://media.istockphoto.com/id/831648336/vector/translate-icon-vector-translation-from-japanese-to-english-flat-icon.jpg?s=612x612&w=0&k=20&c=EArygXGP2icnbN8JTe4t2ajifXp6ay8zODYLAE6AnWw=">
+                </li>
+            </ul>
+        </div>
+    </div>
+    <div class="text">Download <b>UltraEdit</b> For Windows<img
+            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS69DdG1wcMb85DoK23Bdme56kIKNTkXZhKWQ&s"
+            class="img2"></div>
+    <div class="text2">Download and try UltraEdit before you buy it!This download includes the full Windows </div>
+    <div class="text3">version of the text editor</div>
+    <div class="down">Download Mac or Linux version</div>
+    <div class="text4">
+        <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtzrt6Y9a08gNzWiRN7zpNRqy7NcCPj-GKEA&s">
+        </div>
+        <div class="text5">Download
+            Ultra Edit</div>
+        <div class="text6">v2023.1(released 08/16/2023)⎸Hotflix</div>
+    </div>
+    <div class="cont">
+        <div class="item1">
+            <div class="lang"><b>English</b></div>
+            <div class="sub"><pre>   </pre></div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>Deutsch</b></div>
+            <div class="sub">German</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>Italiano</b></div>
+            <div class="sub">Italian</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>Español</b></div>
+            <div class="sub">Spanish</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>Français</b></div>
+            <div class="sub">French</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>Português brasileiro</b></div>
+            <div class="sub">Brazilian Portugese</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>日本</b></div>
+            <div class="sub">Japanese</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>한국어</b></div>
+            <div class="sub">Korean</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>中国</b></div>
+            <div class="sub">Chinese</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+        <div class="item1">
+            <div class="lang"><b>中国</b></div>
+            <div class="sub">Traditional Chinese</div>
+            <div class="item11">
+                <div class="item111"><a href="none">Download 32-bit</a></div>
+                <div class="item112"><a href="none">Download 64-bit</a></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
